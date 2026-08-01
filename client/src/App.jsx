@@ -8,6 +8,8 @@ import RoomDetails from "./pages/RoomDetails";
 import MyBookings from "./pages/MyBookings";
 import About from "./pages/About";
 import EmergencySOS from "./pages/EmergencySOS";
+import LocalConnect from "./pages/LocalConnect";
+import LocalBusinessDetails from "./pages/LocalBusinessDetails";
 import Rides from "./pages/Rides";
 import AIChatBot from "./components/AIChatBot";
 import MapView from "./pages/MapView.jsx";
@@ -37,6 +39,14 @@ const App = () => {
           <Route path="/Rides" element={<Rides />} />
           <Route path="/MapView" element={<MapView />} />
           <Route path="/about" element={<About />} />
+          <Route 
+    path="/local-connect" 
+    element={<LocalConnect />} 
+/>
+<Route 
+  path="/local-business/:id" 
+  element={<LocalBusinessDetails />} 
+/>
           <Route path="/emergency" element={<EmergencySOS />} />
           <Route path="/owner" element={<Layout />}>
           

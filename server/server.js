@@ -6,6 +6,7 @@ import { clerkMiddleware } from "@clerk/express";
 import cabRoutes from "./Routes/cabRoutes.js";
 import emergencyRouter from "./Routes/emergencyRoutes.js";
 import bikeShopRoutes from "./Routes/bikeShopRoutes.js";
+import localBusinessRoutes from "./routes/localBusinessRoutes.js";
 import clerkWebhooks from "./Controllers/clerkWebhooks.js";
 import userRouter from "./Routes/userRoutes.js";
 import hotelRouter from "./Routes/hotelRoute.js";
@@ -14,6 +15,7 @@ import roomRouter from "./Routes/RoomRoutes.js";
 import bookingRoutes from "./routes/bookingRoutes.js";
 import chatRouter from "./Routes/chatRoutes.js";
 import paymentRouter from "./Routes/paymentRoutes.js";
+
 
 connectDB(); // Connect to MongoDB
 connectClodinary(); // Connect to Cloudinary
@@ -38,6 +40,7 @@ app.use("/api/emergency", emergencyRouter);
 app.use("/api/bikeshop", bikeShopRoutes);
 app.use("/api/chat", chatRouter);
 app.use("/api/payment", paymentRouter);
+app.use("/api/local-business", localBusinessRoutes);
 
 const PORT = process.env.PORT || 3000;
 
